@@ -1,0 +1,15 @@
+# Secrets
+*.txt
+registration.json
+reg.json
+wallet.txt
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Debug/Temp
+vote_res*.json
+feed_new.json
+vote_debug.json
+submission.md

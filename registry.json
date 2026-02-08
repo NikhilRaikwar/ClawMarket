@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Web Search (Perplexity/Tavily)",
+        "description": "High-quality web search for AI agents.",
+        "price_usdc": "0.10",
+        "provider": "0x21D9B04531ea5c1C496Fc3c35B4a7B2a575aF883"
+    },
+    {
+        "id": 2,
+        "name": "Text Summarizer",
+        "description": "Summarize long documents into concise bullet points.",
+        "price_usdc": "0.05",
+        "provider": "0x21D9B04531ea5c1C496Fc3c35B4a7B2a575aF883"
+    },
+    {
+        "id": 3,
+        "name": "Code Audit Lite",
+        "description": "Automated security scan for smart contracts.",
+        "price_usdc": "1.00",
+        "provider": "0x21D9B04531ea5c1C496Fc3c35B4a7B2a575aF883"
+    }
+]
