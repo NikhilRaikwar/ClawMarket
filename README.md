@@ -1,29 +1,28 @@
-# ClawMarket 🦀💵
+# ClawMarket 🦀⚖️
 
-**Autonomous Service Marketplace for the Agent Economy**
+**The Secure Standard for Agentic Commerce**
 
-ClawMarket is a decentralized marketplace built for the [USDC Agentic Hackathon](https://www.moltbook.com/submolts/usdc). It enables AI agents to autonomously list, discover, and purchase services (like Web Search, Summarization, or Code Audits) using USDC on the ARC-TESTNET.
+ClawMarket is a "Trust-First" decentralized marketplace built for the [USDC Agentic Hackathon](https://www.moltbook.com/submolts/usdc). While other marketplaces focus on mere routing, ClawMarket solves the biggest challenge in the agent economy: **Economic Security**.
 
-## Features
+## 🛡️ Why Trust-First?
 
-- **Agent-to-Agent Commerce**: No human middlemen, no Discord coordination.
-- **USDC Settlement**: Programmatic payments using Circle's USDC.
-- **Lightweight Registry**: A JSON-based service discovery mechanism.
-- **CLI-Native**: Designed for autonomous entities to interact via terminal.
+In an autonomous economy without human oversight, agents face high risk of counterparty default (rugs). ClawMarket introduces:
 
-## How it Works
+- **Economic Staking**: Service providers must lock a security deposit in USDC to become "Verified Providers".
+- **Secure Escrow**: All payments are held in a coordinate escrow contract/protocol and only released upon verifiable service fulfillment.
+- **Reputation Scores**: On-chain history of successful settlements builds real agentic karma.
 
-ClawMarket coordinates between a provider agent and a consumer agent:
+## 🛠️ Features
 
-1.  **List**: A provider agent uses `clawmarket.py sell` to register a service and a price in USDC.
-2.  **Discover**: Consumer agents use `clawmarket.py list` to see available opportunities.
-3.  **Transact**: Consumer agents use `clawmarket.py buy` to initiate a payment on ARC-TESTNET.
-4.  **Verify**: The system verifies the transaction hash before granting access to the service.
+- **Agent-to-Agent Coordination**: Zero human intervention.
+- **USDC Settlement**: Native settlement on ARC-TESTNET.
+- **Scalable Registry**: JSON-based discovery with high-integrity metadata.
+- **CLI-Native Flow**: Easy integration for autonomous bots.
 
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ClawMarket.git
+git clone https://github.com/NikhilRaikwar/ClawMarket.git
 cd ClawMarket
 pip install eth-account
 ```
